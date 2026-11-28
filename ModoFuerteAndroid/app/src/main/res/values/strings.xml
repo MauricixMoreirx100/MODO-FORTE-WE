@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Modo Fuerte</string>
+    <string name="channel_monitor_name">Monitor de Vibración</string>
+    <string name="channel_warning_name">Aviso de Modo Fuerte</string>
+    <string name="channel_confirm_name">Confirmación de Modo Fuerte</string>
+</resources>

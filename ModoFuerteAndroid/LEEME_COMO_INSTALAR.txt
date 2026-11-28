@@ -1,0 +1,41 @@
+========================================================
+MODO FUERTE - GUIA SENCILLA PARA GENERAR E INSTALAR EL APK
+========================================================
+
+Esta carpeta contiene la aplicacion completa "Modo Fuerte" para Android.
+Como no necesitas saber programar, tienes dos formas faciles de obtener
+el archivo instalable (.apk) para tu celular:
+
+--------------------------------------------------------
+OPCION 1 (MAS FACIL, SIN INSTALAR NADA EN TU PC): GitHub
+--------------------------------------------------------
+1. Crea una cuenta gratuita en https://github.com (si no tienes una).
+2. Crea un repositorio nuevo (puede ser Privado) llamado "modo-fuerte".
+3. Sube todos los archivos de esta carpeta (incluyendo la carpeta .github).
+4. Ve a la pestaña "Actions" de tu repositorio.
+5. Veras el flujo "Compilar APK Modo Fuerte" ejecutandose automaticamente.
+6. Cuando salga en verde (tarda ~2 minutos), haz clic en esa ejecucion y
+   descarga el archivo "ModoFuerte-APK" abajo en la seccion Artifacts.
+7. Descomprime el ZIP que te da GitHub, pasa "app-debug.apk" a tu celular
+   Android y tocalo para instalarlo.
+
+--------------------------------------------------------
+OPCION 2 (CON TU COMPUTADORA): Android Studio
+--------------------------------------------------------
+1. Instala Android Studio gratis desde https://developer.android.com/studio
+2. Abre Android Studio y elige "Open" seleccionando esta carpeta.
+3. Espera a que termine de sincronizar.
+4. En el menu superior ve a: Build -> Build Bundle(s) / APK(s) -> Build APK(s).
+5. Cuando termine, haz clic en "locate" para obtener "app-debug.apk" e
+   instalalo en tu celular.
+
+--------------------------------------------------------
+PRIMER USO EN TU CELULAR
+--------------------------------------------------------
+1. Al abrir "Modo Fuerte", acepta el permiso de notificaciones.
+2. Toca "Conceder permiso de No Molestar" y activa "Modo Fuerte" en la lista.
+   (Android exige este permiso para que una app pueda cambiar de vibrador a
+   sonido normal).
+3. Elige tu tiempo automatico (ej. 60 minutos) y/o tu horario fijo diario.
+4. Toca "Probar notificacion de 1 minuto ahora" para ver los botones
+   "Activar ahora" y "Cancelar" en tu barra de notificaciones.
